@@ -1,6 +1,20 @@
 {
   "app": {
-    "signingConfigs": [],
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/Jacob/.ohos/config/default_OutsideTheWall_cX8WTL_UGH0aL78JCq3YJor2cgy6dX9DpCRPIajL3WY=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B86BAA3019657A8C451507DB0CB857ED00A3CD31411224F2A82115BA24B10A415AD50DFC2FF38FC",
+          "profile": "/Users/Jacob/.ohos/config/default_OutsideTheWall_cX8WTL_UGH0aL78JCq3YJor2cgy6dX9DpCRPIajL3WY=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/Jacob/.ohos/config/default_OutsideTheWall_cX8WTL_UGH0aL78JCq3YJor2cgy6dX9DpCRPIajL3WY=.p12",
+          "storePassword": "0000001B03F836720F06635FA87FBADF030A3859CF924457F50121D0164E1C0773E23FD64B48D05EF3F92E"
+        }
+      }
+    ],
     "products": [
       {
         "name": "default",
